@@ -36,7 +36,8 @@ body:
     attributes:
       label: Wrapper Version
       options:
-        - "Template-1.0.28"
+        - "Template-1.0.29"
+        - "Template-1.0.28 (not supported)"
         - "Template-1.0.27 (not supported)"
         - "Template-1.0.26 (not supported)"
         - "Template-1.0.25 (not supported)"
