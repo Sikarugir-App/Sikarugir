@@ -34,7 +34,7 @@ body:
   - type: dropdown
     id: wrapper
     attributes:
-      label: Wrapper Version
+      label: Template Version
       options:
         - "Template-1.0.30"
         - "Template-1.0.29 (not supported)"
