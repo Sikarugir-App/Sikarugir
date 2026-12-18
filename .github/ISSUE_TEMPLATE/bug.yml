@@ -58,7 +58,8 @@ body:
       label: Engine
       description: What Engine were you using?
       options:
-        - "WS12WineSikarugir11.0_1"
+        - "WS12WineSikarugir11.0_2"
+        - "WS12WineSikarugir11.0_1 (not supported)"
         - "WS12WineSikarugir10.0_8 (not supported)"
         - "WS12WineCX24.0.7_7 (not supported)"
         - "WS12WineCX23.7.1_4 (not supported)"
