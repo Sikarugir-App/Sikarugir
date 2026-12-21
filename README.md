@@ -74,7 +74,7 @@ Sources can be found https://github.com/Sikarugir-App/Sikarugir-foss-sources
 
 <br>
 
-## Components that don't fall under LGPL-2.1 license
+## Proprietary components
 _master wrappers Template-1.0/Wineskin-3.0.6-1 or greater_
 - `Sikarugir Launcher` (Running in wineskin compatibility mode)
 - `Creator.app` (v1.0.1 or greater)
